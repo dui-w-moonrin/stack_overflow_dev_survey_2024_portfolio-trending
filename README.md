@@ -27,15 +27,13 @@ This project summarizes **current (2024)** and **future (next-year)** technology
 - Demographics (age, education, geography)
 
 ## Dashboards & Exports
-- **IBM Cognos Dashboard (primary):**  
-  https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FCapstone%2BDashboard%2BFinal&action=view&mode=dashboard&subView=model0000019bcfc8d7e7_00000003&nav_filter=true  
+- [**IBM Cognos Dashboard (primary):**](https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FCapstone%2BDashboard%2BFinal&action=view&mode=dashboard&subView=model0000019bcfc8d7e7_00000003&nav_filter=true)  
   *(IBM account required)*
 
 - **PDF export (offline copy):**  
   `/artifacts/dashboards/CapstoneDashboardFinal.pdf`
 
-- **Looker Studio version (backup):**  
-  https://lookerstudio.google.com/reporting/52b6fd33-3522-4a29-b43b-30cb14a99992  
+- [**Looker Studio version (backup):**](https://lookerstudio.google.com/reporting/52b6fd33-3522-4a29-b43b-30cb14a99992)
   *(Google account required)*
 
 > Visualization styles differ between Cognos and Looker Studio due to platform limitations,  
