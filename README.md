@@ -13,7 +13,7 @@ It showcases:
 > Note: This repo does **not** include the full capstone submission package to avoid enabling copy/reuse by other learners.
 
 ## Data Source
-![Dataset cover](/images/dataset_cover.jpg "Dataset Cover")
+![Dataset cover](/images/dataset_cover.png "Dataset Cover")
 
 - Kaggle dataset: **Stack Overflow Annual Developer Survey 2024** (berkayalan)  
   https://www.kaggle.com/datasets/berkayalan/stack-overflow-annual-developer-survey-2024
@@ -46,7 +46,7 @@ This project summarizes **current (2024)** and **future (next-year)** technology
 ## Key Findings
 
 ### 1) Languages
-![Language trends](/images/languages_trends.jpg "Language Trends")
+![Language trends](/images/languages_trends.png "Language Trends")
 
 **Findings**
 - **JavaScript** and **SQL** are #1–#2 in both current usage and next-year demand.
@@ -59,7 +59,7 @@ This project summarizes **current (2024)** and **future (next-year)** technology
 - Add targeted learning paths for **Go/Rust** for teams building performance or cloud-native services.
 
 ### 2) Databases
-![Database trends](/images/database_trends.jpg "Database Trends")
+![Database trends](/images/database_trends.png "Database Trends")
 
 **Findings**
 - **PostgreSQL** is the clear #1 database for both current use and next-year interest.
@@ -72,16 +72,16 @@ This project summarizes **current (2024)** and **future (next-year)** technology
 - Add **Redis** (and NoSQL basics via **MongoDB**) as targeted tracks for scalable applications.
 
 ### 3) Platforms & Web Frameworks
-![Current services](/images/current_services.jpg "Current Services")
+![Current services](/images/current_services.png "Current Services")
 
 Current usage shows **AWS** leading cloud platforms, while **React** and **Node.js** dominate web frameworks among respondents.
 
-![Future services](/images/future_services.jpg "Future Services")
+![Future services](/images/future_services.png "Future Services")
 
 Next-year interest remains concentrated on **AWS** and major cloud ecosystems, with **React/Node.js** continuing as top targets for web development.
 
 ### 4) Demographics
-![Demographics](/images/demographics.jpg "Demographics")
+![Demographics](/images/demographics.png "Demographics")
 
 Respondents skew **early-career** (18–24 as the largest group), represent a wide set of countries, and mostly report **Bachelor’s/Master’s** education.  
 This context helps interpret trend signals (audience composition matters).
