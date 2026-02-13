@@ -45,7 +45,7 @@ Primary data products:
 - `artifacts/clean_data/lookers/survey_data_bridge_top10_now_then.csv` (optional)  
   Long (bridge) table filtered to Top 10 items for Looker Studio backup
 
-> SQL scripts referenced in this repo live under `sql/` (Postgres).
+> SQL scripts referenced in this repo live under `artifacts/sql/` (Postgres).
 
 ## Outputs
 Dashboards:

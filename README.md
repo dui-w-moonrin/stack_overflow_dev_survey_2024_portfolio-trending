@@ -2,8 +2,8 @@
 **WATCHARAPONG “DUI” MOONRIN**
 
 ## About This Project
-This repository is a **document-first** portfolio artifact derived from my IBM capstone presentation for the IBM Data Analyst Professional Certificate (11 courses).
-[Certificate](https://www.coursera.org/account/accomplishments/specialization/LKMDFVU9N4CF)
+This repository is a **document-first** portfolio artifact derived from my IBM capstone presentation for the [IBM Data Analyst Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/LKMDFVU9N4CF) (11 courses). 
+`artifacts/spl_IBM_da_01_IBM_Data_Analyst.pdf`
 
 It showcases:
 - A trends-focused dashboard (current vs. next-year interest)
@@ -88,7 +88,7 @@ This context helps interpret trend signals (audience composition matters).
 
 ## Repo Structure
 - `raw_data/` — original dataset files (as-is)
-- `artifacts/` — exported dashboard PDFs, cleaned extracts
+- `artifacts/` — exported dashboard PDFs, cleaned extracts, certification evidence
 - `docs/` — ETL/ELT notes, transformation rules, validation notes
 - `images/` — images used in this README
 

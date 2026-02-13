@@ -1,49 +1,59 @@
 # 03 — Transformation Rules (ETL/ELT)
 
-This repo is document-first (no code committed).  
-The rules below describe how multi-select survey data is transformed into BI-friendly datasets.
+This repo is **document-first**. It includes **minimal SQL scripts** for reproducibility, while the main focus is on clear artifacts and documentation.
 
 ## 1) Split multi-select fields
-- Multi-select columns contain multiple items separated by `;`
+Many survey columns are multi-select and stored as `;`-separated strings.
+
 - **Delimiter:** `;`
-- Split each value into an array of items
+- Split each value into items
 - Trim whitespace around each item
 - Drop empty items
 
 Example:
 - Input: `JavaScript;SQL;HTML/CSS`
-- Output rows (long): `JavaScript`, `SQL`, `HTML/CSS`
+- Output items: `JavaScript`, `SQL`, `HTML/CSS`
 
-## 2) Create a bridge (long) table
-Produce a respondent–item bridge table with a standard schema:
+## 2) Build a cleaned wide table (flags) — base dataset
+After splitting, multi-select items are converted into **flag columns** (0/1) at respondent level.
+The original raw multi-select string columns are **not used downstream** for BI datasets.
 
-- `ResponseId` (respondent id)
-- `category`  ∈ {`language`, `database`, `platform`, `webframe`}
-- `status`    ∈ {`have`, `want`}
-- `item`      = single technology label
+- Output artifact: `artifacts/clean_data/survey_data_clean_wide.csv`
+- Grain: **1 row = 1 respondent**
+- Example flag columns:
+  - `languagehaveworkedwith__sql = 1`
+  - `languagewanttoworkwith__python = 1`
 
-This enables correct counting and flexible filtering in BI tools.
+This wide table is the **base dataset** for all SQL aggregations.
 
-## 3) Drop the original raw multi-select columns (downstream)
-After the bridge is produced:
-- Do **not** use the original multi-select string columns in BI datasets
-- Keep either:
-  - the bridge table (long), or
-  - wide flags (optional) derived from the bridge
+## 3) Reduce data for BI (Top 10 tables) — SQL (Postgres)
+To keep dashboards fast, the wide table is reduced into compact Top 10 datasets using SQL:
 
-## 4) Reduce data for BI (Top 10)
-To keep dashboards fast:
-- Compute Top 10 items per `category` + `status` using:
-  - `respondent_count = COUNT(DISTINCT ResponseId)`
-  - `rank = dense_rank() over (...)`
-- Create:
-  - `tech_top10_for_cognos` (ranking table)
-  - `survey_data_bridge_top10_now_then` (bridge filtered to Top 10)
+- `tech_top10_for_cognos`  
+  Ranking table used directly by Cognos charts
+- `survey_data_bridge_top10_now_then` (optional)  
+  Long (bridge) table filtered to Top 10 items for Looker Studio backup
 
-## 5) Wide flags (optional)
-When a wide schema is preferred:
-- Pivot Top 10 items into boolean/int flags per respondent (e.g., `lang_have_sql = 1`)
-- Use only Top 10 items to keep the wide table manageable
+Counting rule (trend metric):
+- Trend ranking is based on **distinct respondent counts**.
+- When computed from wide flags, this is equivalent to **SUM(flag)** per technology.
 
----
-Owner: Watcharapong “Dui” Moonrin
+Ranking rule:
+- `rank = dense_rank() over (partition by group, stage order by respondent_count desc, tech asc)`
+
+SQL location:
+- `artifacts/sql/tech_top10_for_cognos.sql`
+- `artifacts/sql/survey_data_bridge_top10_now_then.sql`
+
+## 4) Optional bridge table (Looker Studio backup)
+For Looker Studio, a **long (bridge) table** filtered to Top 10 items can be used as a single datasource.
+
+Recommended schema:
+- `ResponseId`
+- `category` ∈ {`language`, `database`, `platform`, `webframework`}
+- `status` ∈ {`now`, `then`} *(or `have`, `want` — keep consistent with the dashboard)*
+- `item` = technology label
+
+This design enables:
+- filtering by `cat` (category selector)
+- toggling by `status` (now vs then)
