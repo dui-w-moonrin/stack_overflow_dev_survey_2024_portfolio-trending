@@ -1,0 +1,239 @@
+chart_type,Age,Country,EdLevel,respondent_count,respondent_pct,age_sort
+age,Under 18 years old,,,136,0.72,0.0
+age,18-24 years old,,,2988,15.86,1.0
+age,25-34 years old,,,7788,41.33,2.0
+age,35-44 years old,,,5149,27.32,3.0
+age,45-54 years old,,,2053,10.89,4.0
+age,55-64 years old,,,632,3.35,5.0
+age,65 years or older,,,75,0.4,6.0
+age,Prefer not to say,,,24,0.13,7.0
+country,,United States of America,,3441,,
+country,,Germany,,1339,,
+country,,India,,1316,,
+country,,United Kingdom of Great Britain and Northern Ireland,,1053,,
+country,,Ukraine,,931,,
+country,,Canada,,661,,
+country,,France,,598,,
+country,,Brazil,,587,,
+country,,Poland,,494,,
+country,,Netherlands,,480,,
+country,,Italy,,452,,
+country,,Australia,,444,,
+country,,Spain,,409,,
+country,,Sweden,,298,,
+country,,Austria,,288,,
+country,,Switzerland,,283,,
+country,,Czech Republic,,217,,
+country,,Turkey,,213,,
+country,,Belgium,,184,,
+country,,Israel,,174,,
+country,,Denmark,,170,,
+country,,Mexico,,169,,
+country,,Norway,,167,,
+country,,Romania,,166,,
+country,,Pakistan,,151,,
+country,,Bangladesh,,143,,
+country,,Portugal,,136,,
+country,,Indonesia,,136,,
+country,,New Zealand,,132,,
+country,,Greece,,127,,
+country,,Russian Federation,,126,,
+country,,Argentina,,126,,
+country,,Hungary,,120,,
+country,,South Africa,,119,,
+country,,Bulgaria,,109,,
+country,,Finland,,104,,
+country,,China,,100,,
+country,,Nigeria,,97,,
+country,,Japan,,96,,
+country,,Serbia,,96,,
+country,,"Iran, Islamic Republic of...",,90,,
+country,,Ireland,,87,,
+country,,Taiwan,,86,,
+country,,Colombia,,86,,
+country,,Sri Lanka,,83,,
+country,,Slovakia,,78,,
+country,,Viet Nam,,76,,
+country,,Egypt,,75,,
+country,,Kenya,,74,,
+country,,Philippines,,72,,
+country,,Singapore,,65,,
+country,,Lithuania,,64,,
+country,,Malaysia,,62,,
+country,,Thailand,,59,,
+country,,Croatia,,53,,
+country,,Hong Kong (S.A.R.),,52,,
+country,,Chile,,49,,
+country,,Nepal,,47,,
+country,,United Arab Emirates,,47,,
+country,,Uruguay,,45,,
+country,,South Korea,,44,,
+country,,Latvia,,44,,
+country,,Estonia,,38,,
+country,,Slovenia,,38,,
+country,,Peru,,30,,
+country,,Morocco,,27,,
+country,,Georgia,,26,,
+country,,Costa Rica,,25,,
+country,,Ghana,,24,,
+country,,"Venezuela, Bolivarian Republic of...",,24,,
+country,,Bosnia and Herzegovina,,24,,
+country,,Algeria,,23,,
+country,,Kazakhstan,,23,,
+country,,Belarus,,22,,
+country,,Tunisia,,21,,
+country,,Paraguay,,21,,
+country,,Saudi Arabia,,21,,
+country,,Uzbekistan,,19,,
+country,,Ecuador,,19,,
+country,,Luxembourg,,18,,
+country,,Dominican Republic,,18,,
+country,,Cyprus,,18,,
+country,,Guatemala,,16,,
+country,,Ethiopia,,16,,
+country,,Republic of Korea,,16,,
+country,,Republic of North Macedonia,,16,,
+country,,United Republic of Tanzania,,15,,
+country,,Uganda,,15,,
+country,,Jordan,,15,,
+country,,Iceland,,14,,
+country,,Afghanistan,,13,,
+country,,Azerbaijan,,13,,
+country,,Lebanon,,13,,
+country,,Zimbabwe,,12,,
+country,,Bolivia,,12,,
+country,,Iraq,,12,,
+country,,Armenia,,11,,
+country,,Republic of Moldova,,11,,
+country,,Rwanda,,10,,
+country,,Albania,,10,,
+country,,Cuba,,9,,
+country,,Syrian Arab Republic,,9,,
+country,,Montenegro,,9,,
+country,,Nicaragua,,8,,
+country,,Cambodia,,8,,
+country,,Palestine,,8,,
+country,,Malta,,8,,
+country,,Kosovo,,8,,
+country,,Isle of Man,,7,,
+country,,Cameroon,,7,,
+country,,Côte d'Ivoire,,7,,
+country,,Kyrgyzstan,,7,,
+country,,El Salvador,,7,,
+country,,Mongolia,,7,,
+country,,Myanmar,,7,,
+country,,Nomadic,,6,,
+country,,Panama,,6,,
+country,,Honduras,,5,,
+country,,Zambia,,5,,
+country,,Angola,,5,,
+country,,Maldives,,4,,
+country,,Malawi,,4,,
+country,,Benin,,4,,
+country,,Oman,,4,,
+country,,Turkmenistan,,4,,
+country,,Mauritius,,4,,
+country,,Jamaica,,4,,
+country,,Somalia,,4,,
+country,,Togo,,4,,
+country,,Trinidad and Tobago,,3,,
+country,,Suriname,,3,,
+country,,Sudan,,3,,
+country,,Qatar,,3,,
+country,,"Congo, Republic of the...",,3,,
+country,,Madagascar,,3,,
+country,,Andorra,,3,,
+country,,Bahrain,,3,,
+country,,Burkina Faso,,2,,
+country,,Bhutan,,2,,
+country,,Yemen,,2,,
+country,,Monaco,,2,,
+country,,Mozambique,,2,,
+country,,Mauritania,,2,,
+country,,Democratic Republic of the Congo,,2,,
+country,,Senegal,,2,,
+country,,Burundi,,2,,
+country,,Tajikistan,,1,,
+country,,Kuwait,,1,,
+country,,Namibia,,1,,
+country,,Mali,,1,,
+country,,Antigua and Barbuda,,1,,
+country,,Niger,,1,,
+country,,Barbados,,1,,
+country,,Samoa,,1,,
+country,,Belize,,1,,
+country,,Guyana,,1,,
+country,,Fiji,,1,,
+country,,Brunei Darussalam,,1,,
+country,,Central African Republic,,1,,
+country,,Cape Verde,,1,,
+country,,Sierra Leone,,1,,
+education,,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",8629,45.79,
+education,,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",5000,26.53,
+education,,,Some college/university study without earning a degree,2456,13.03,
+education,,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",1143,6.07,
+education,,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",661,3.51,
+education,,,"Associate degree (A.A., A.S., etc.)",634,3.36,
+education,,,Something else,190,1.01,
+education,,,Primary/elementary school,132,0.7,
+age_x_education,Under 18 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",73,,0.0
+age_x_education,Under 18 years old,,Primary/elementary school,38,,0.0
+age_x_education,Under 18 years old,,Some college/university study without earning a degree,10,,0.0
+age_x_education,Under 18 years old,,Something else,7,,0.0
+age_x_education,Under 18 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",5,,0.0
+age_x_education,Under 18 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",2,,0.0
+age_x_education,Under 18 years old,,"Associate degree (A.A., A.S., etc.)",1,,0.0
+age_x_education,18-24 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",1468,,1.0
+age_x_education,18-24 years old,,Some college/university study without earning a degree,496,,1.0
+age_x_education,18-24 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",495,,1.0
+age_x_education,18-24 years old,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",299,,1.0
+age_x_education,18-24 years old,,"Associate degree (A.A., A.S., etc.)",132,,1.0
+age_x_education,18-24 years old,,Something else,53,,1.0
+age_x_education,18-24 years old,,Primary/elementary school,25,,1.0
+age_x_education,18-24 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",20,,1.0
+age_x_education,25-34 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",3985,,2.0
+age_x_education,25-34 years old,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",2178,,2.0
+age_x_education,25-34 years old,,Some college/university study without earning a degree,843,,2.0
+age_x_education,25-34 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",288,,2.0
+age_x_education,25-34 years old,,"Associate degree (A.A., A.S., etc.)",231,,2.0
+age_x_education,25-34 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",157,,2.0
+age_x_education,25-34 years old,,Something else,76,,2.0
+age_x_education,25-34 years old,,Primary/elementary school,30,,2.0
+age_x_education,35-44 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",2115,,3.0
+age_x_education,35-44 years old,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",1685,,3.0
+age_x_education,35-44 years old,,Some college/university study without earning a degree,665,,3.0
+age_x_education,35-44 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",249,,3.0
+age_x_education,35-44 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",197,,3.0
+age_x_education,35-44 years old,,"Associate degree (A.A., A.S., etc.)",176,,3.0
+age_x_education,35-44 years old,,Something else,36,,3.0
+age_x_education,35-44 years old,,Primary/elementary school,26,,3.0
+age_x_education,45-54 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",783,,4.0
+age_x_education,45-54 years old,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",616,,4.0
+age_x_education,45-54 years old,,Some college/university study without earning a degree,344,,4.0
+age_x_education,45-54 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",153,,4.0
+age_x_education,45-54 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",70,,4.0
+age_x_education,45-54 years old,,"Associate degree (A.A., A.S., etc.)",68,,4.0
+age_x_education,45-54 years old,,Something else,12,,4.0
+age_x_education,45-54 years old,,Primary/elementary school,7,,4.0
+age_x_education,55-64 years old,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",237,,5.0
+age_x_education,55-64 years old,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",196,,5.0
+age_x_education,55-64 years old,,Some college/university study without earning a degree,88,,5.0
+age_x_education,55-64 years old,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",65,,5.0
+age_x_education,55-64 years old,,"Associate degree (A.A., A.S., etc.)",22,,5.0
+age_x_education,55-64 years old,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",17,,5.0
+age_x_education,55-64 years old,,Primary/elementary school,4,,5.0
+age_x_education,55-64 years old,,Something else,3,,5.0
+age_x_education,65 years or older,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",25,,6.0
+age_x_education,65 years or older,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",22,,6.0
+age_x_education,65 years or older,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",13,,6.0
+age_x_education,65 years or older,,Some college/university study without earning a degree,7,,6.0
+age_x_education,65 years or older,,"Associate degree (A.A., A.S., etc.)",4,,6.0
+age_x_education,65 years or older,,Primary/elementary school,2,,6.0
+age_x_education,65 years or older,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",1,,6.0
+age_x_education,65 years or older,,Something else,1,,6.0
+age_x_education,Prefer not to say,,"Bachelor’s degree (B.A., B.S., B.Eng., etc.)",11,,7.0
+age_x_education,Prefer not to say,,"Master’s degree (M.A., M.S., M.Eng., MBA, etc.)",4,,7.0
+age_x_education,Prefer not to say,,Some college/university study without earning a degree,3,,7.0
+age_x_education,Prefer not to say,,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",2,,7.0
+age_x_education,Prefer not to say,,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",2,,7.0
+age_x_education,Prefer not to say,,Something else,2,,7.0

@@ -1,0 +1,81 @@
+group,stage,source_column,tech,respondent_count,rank
+Language,Have,LanguageHaveWorkedWith,JavaScript,14943,1
+Language,Have,LanguageHaveWorkedWith,SQL,12602,2
+Language,Have,LanguageHaveWorkedWith,HTML/CSS,12410,3
+Language,Have,LanguageHaveWorkedWith,TypeScript,10709,4
+Language,Have,LanguageHaveWorkedWith,Python,9590,5
+Language,Have,LanguageHaveWorkedWith,Bash/Shell (all shells),7244,6
+Language,Have,LanguageHaveWorkedWith,C#,6340,7
+Language,Have,LanguageHaveWorkedWith,Java,5982,8
+Language,Have,LanguageHaveWorkedWith,PHP,4644,9
+Language,Have,LanguageHaveWorkedWith,PowerShell,3438,10
+Language,Want,LanguageWantToWorkWith,JavaScript,11541,1
+Language,Want,LanguageWantToWorkWith,SQL,10944,2
+Language,Want,LanguageWantToWorkWith,TypeScript,10437,3
+Language,Want,LanguageWantToWorkWith,HTML/CSS,10016,4
+Language,Want,LanguageWantToWorkWith,Python,8919,5
+Language,Want,LanguageWantToWorkWith,Go,5661,6
+Language,Want,LanguageWantToWorkWith,Rust,5597,7
+Language,Want,LanguageWantToWorkWith,C#,5590,8
+Language,Want,LanguageWantToWorkWith,Bash/Shell (all shells),5582,9
+Language,Want,LanguageWantToWorkWith,Java,4048,10
+Database,Have,DatabaseHaveWorkedWith,PostgreSQL,11514,1
+Database,Have,DatabaseHaveWorkedWith,MySQL,8556,2
+Database,Have,DatabaseHaveWorkedWith,SQLite,7021,3
+Database,Have,DatabaseHaveWorkedWith,MongoDB,5930,4
+Database,Have,DatabaseHaveWorkedWith,Microsoft SQL Server,5870,5
+Database,Have,DatabaseHaveWorkedWith,Redis,5814,6
+Database,Have,DatabaseHaveWorkedWith,MariaDB,3994,7
+Database,Have,DatabaseHaveWorkedWith,Elasticsearch,3491,8
+Database,Have,DatabaseHaveWorkedWith,Dynamodb,2268,9
+Database,Have,DatabaseHaveWorkedWith,Oracle,1907,10
+Database,Want,DatabaseWantToWorkWith,PostgreSQL,12193,1
+Database,Want,DatabaseWantToWorkWith,Redis,6384,2
+Database,Want,DatabaseWantToWorkWith,SQLite,6295,3
+Database,Want,DatabaseWantToWorkWith,MySQL,6204,4
+Database,Want,DatabaseWantToWorkWith,MongoDB,5618,5
+Database,Want,DatabaseWantToWorkWith,Microsoft SQL Server,4345,6
+Database,Want,DatabaseWantToWorkWith,Elasticsearch,3665,7
+Database,Want,DatabaseWantToWorkWith,MariaDB,3078,8
+Database,Want,DatabaseWantToWorkWith,Dynamodb,2154,9
+Database,Want,DatabaseWantToWorkWith,Supabase,1623,10
+Platform,Have,PlatformHaveWorkedWith,Amazon Web Services (AWS),10871,1
+Platform,Have,PlatformHaveWorkedWith,Microsoft Azure,6681,2
+Platform,Have,PlatformHaveWorkedWith,Google Cloud,5537,3
+Platform,Have,PlatformHaveWorkedWith,Cloudflare,3874,4
+Platform,Have,PlatformHaveWorkedWith,Digital Ocean,3170,5
+Platform,Have,PlatformHaveWorkedWith,Firebase,3025,6
+Platform,Have,PlatformHaveWorkedWith,Vercel,2875,7
+Platform,Have,PlatformHaveWorkedWith,Heroku,2002,8
+Platform,Have,PlatformHaveWorkedWith,Netlify,1662,9
+Platform,Have,PlatformHaveWorkedWith,Hetzner,1392,10
+Platform,Want,PlatformWantToWorkWith,Amazon Web Services (AWS),10516,1
+Platform,Want,PlatformWantToWorkWith,Microsoft Azure,6380,2
+Platform,Want,PlatformWantToWorkWith,Google Cloud,5431,3
+Platform,Want,PlatformWantToWorkWith,Cloudflare,4219,4
+Platform,Want,PlatformWantToWorkWith,Digital Ocean,2908,5
+Platform,Want,PlatformWantToWorkWith,Vercel,2776,6
+Platform,Want,PlatformWantToWorkWith,Firebase,2720,7
+Platform,Want,PlatformWantToWorkWith,Hetzner,1577,8
+Platform,Want,PlatformWantToWorkWith,Supabase,1368,9
+Platform,Want,PlatformWantToWorkWith,Netlify,1267,10
+Webframe,Have,WebframeHaveWorkedWith,Node.js,9230,1
+Webframe,Have,WebframeHaveWorkedWith,React,8999,2
+Webframe,Have,WebframeHaveWorkedWith,jQuery,4810,3
+Webframe,Have,WebframeHaveWorkedWith,Express,4408,4
+Webframe,Have,WebframeHaveWorkedWith,Next.js,4399,5
+Webframe,Have,WebframeHaveWorkedWith,ASP.NET CORE,4319,6
+Webframe,Have,WebframeHaveWorkedWith,Angular,4038,7
+Webframe,Have,WebframeHaveWorkedWith,Vue.js,3642,8
+Webframe,Have,WebframeHaveWorkedWith,ASP.NET,3094,9
+Webframe,Have,WebframeHaveWorkedWith,Spring Boot,2916,10
+Webframe,Want,WebframeWantToWorkWith,React,8223,1
+Webframe,Want,WebframeWantToWorkWith,Node.js,8096,2
+Webframe,Want,WebframeWantToWorkWith,Next.js,4458,3
+Webframe,Want,WebframeWantToWorkWith,ASP.NET CORE,4166,4
+Webframe,Want,WebframeWantToWorkWith,Vue.js,3903,5
+Webframe,Want,WebframeWantToWorkWith,Angular,3309,6
+Webframe,Want,WebframeWantToWorkWith,Express,3216,7
+Webframe,Want,WebframeWantToWorkWith,FastAPI,2823,8
+Webframe,Want,WebframeWantToWorkWith,Spring Boot,2674,9
+Webframe,Want,WebframeWantToWorkWith,Svelte,2559,10

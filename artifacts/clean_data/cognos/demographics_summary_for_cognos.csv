@@ -1,0 +1,239 @@
+metric,dim1,dim2,respondent_count
+Age,25-34 years old,,7788
+Age,35-44 years old,,5149
+Age,18-24 years old,,2988
+Age,45-54 years old,,2053
+Age,55-64 years old,,632
+Age,Under 18 years old,,136
+Age,65 years or older,,75
+Age,Prefer not to say,,24
+Country,United States of America,,3441
+Country,Germany,,1339
+Country,India,,1316
+Country,United Kingdom of Great Britain and Northern Ireland,,1053
+Country,Ukraine,,931
+Country,Canada,,661
+Country,France,,598
+Country,Brazil,,587
+Country,Poland,,494
+Country,Netherlands,,480
+Country,Italy,,452
+Country,Australia,,444
+Country,Spain,,409
+Country,Sweden,,298
+Country,Austria,,288
+Country,Switzerland,,283
+Country,Czech Republic,,217
+Country,Turkey,,213
+Country,Belgium,,184
+Country,Israel,,174
+Country,Denmark,,170
+Country,Mexico,,169
+Country,Norway,,167
+Country,Romania,,166
+Country,Pakistan,,151
+Country,Bangladesh,,143
+Country,Portugal,,136
+Country,Indonesia,,136
+Country,New Zealand,,132
+Country,Greece,,127
+Country,Argentina,,126
+Country,Russian Federation,,126
+Country,Hungary,,120
+Country,South Africa,,119
+Country,Bulgaria,,109
+Country,Finland,,104
+Country,China,,100
+Country,Nigeria,,97
+Country,Japan,,96
+Country,Serbia,,96
+Country,"Iran, Islamic Republic of...",,90
+Country,Ireland,,87
+Country,Taiwan,,86
+Country,Colombia,,86
+Country,Sri Lanka,,83
+Country,Slovakia,,78
+Country,Viet Nam,,76
+Country,Egypt,,75
+Country,Kenya,,74
+Country,Philippines,,72
+Country,Singapore,,65
+Country,Lithuania,,64
+Country,Malaysia,,62
+Country,Thailand,,59
+Country,Croatia,,53
+Country,Hong Kong (S.A.R.),,52
+Country,Chile,,49
+Country,Nepal,,47
+Country,United Arab Emirates,,47
+Country,Uruguay,,45
+Country,South Korea,,44
+Country,Latvia,,44
+Country,Estonia,,38
+Country,Slovenia,,38
+Country,Peru,,30
+Country,Morocco,,27
+Country,Georgia,,26
+Country,Costa Rica,,25
+Country,Bosnia and Herzegovina,,24
+Country,Ghana,,24
+Country,"Venezuela, Bolivarian Republic of...",,24
+Country,Algeria,,23
+Country,Kazakhstan,,23
+Country,Belarus,,22
+Country,Tunisia,,21
+Country,Saudi Arabia,,21
+Country,Paraguay,,21
+Country,Uzbekistan,,19
+Country,Ecuador,,19
+Country,Cyprus,,18
+Country,Dominican Republic,,18
+Country,Luxembourg,,18
+Country,Guatemala,,16
+Country,Ethiopia,,16
+Country,Republic of North Macedonia,,16
+Country,Republic of Korea,,16
+Country,Uganda,,15
+Country,Jordan,,15
+Country,United Republic of Tanzania,,15
+Country,Iceland,,14
+Country,Afghanistan,,13
+Country,Azerbaijan,,13
+Country,Lebanon,,13
+Country,Bolivia,,12
+Country,Iraq,,12
+Country,Zimbabwe,,12
+Country,Republic of Moldova,,11
+Country,Armenia,,11
+Country,Albania,,10
+Country,Rwanda,,10
+Country,Syrian Arab Republic,,9
+Country,Cuba,,9
+Country,Montenegro,,9
+Country,Malta,,8
+Country,Kosovo,,8
+Country,Cambodia,,8
+Country,Palestine,,8
+Country,Nicaragua,,8
+Country,Côte d'Ivoire,,7
+Country,El Salvador,,7
+Country,Cameroon,,7
+Country,Mongolia,,7
+Country,Kyrgyzstan,,7
+Country,Myanmar,,7
+Country,Isle of Man,,7
+Country,Nomadic,,6
+Country,Panama,,6
+Country,Zambia,,5
+Country,Honduras,,5
+Country,Angola,,5
+Country,Somalia,,4
+Country,Maldives,,4
+Country,Malawi,,4
+Country,Jamaica,,4
+Country,Togo,,4
+Country,Oman,,4
+Country,Mauritius,,4
+Country,Turkmenistan,,4
+Country,Benin,,4
+Country,Trinidad and Tobago,,3
+Country,Bahrain,,3
+Country,"Congo, Republic of the...",,3
+Country,Suriname,,3
+Country,Andorra,,3
+Country,Sudan,,3
+Country,Madagascar,,3
+Country,Qatar,,3
+Country,Senegal,,2
+Country,Monaco,,2
+Country,Mozambique,,2
+Country,Bhutan,,2
+Country,Burkina Faso,,2
+Country,Yemen,,2
+Country,Democratic Republic of the Congo,,2
+Country,Mauritania,,2
+Country,Burundi,,2
+Country,Brunei Darussalam,,1
+Country,Namibia,,1
+Country,Mali,,1
+Country,Cape Verde,,1
+Country,Guyana,,1
+Country,Niger,,1
+Country,Samoa,,1
+Country,Antigua and Barbuda,,1
+Country,Fiji,,1
+Country,Kuwait,,1
+Country,Belize,,1
+Country,Tajikistan,,1
+Country,Sierra Leone,,1
+Country,Central African Republic,,1
+Country,Barbados,,1
+EdLevel,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",,8629
+EdLevel,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",,5000
+EdLevel,Some college/university study without earning a degree,,2456
+EdLevel,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",,1143
+EdLevel,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",,661
+EdLevel,"Associate degree (A.A., A.S., etc.)",,634
+EdLevel,Something else,,190
+EdLevel,Primary/elementary school,,132
+Age_by_EdLevel,18-24 years old,"Associate degree (A.A., A.S., etc.)",132
+Age_by_EdLevel,18-24 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",1468
+Age_by_EdLevel,18-24 years old,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",299
+Age_by_EdLevel,18-24 years old,Primary/elementary school,25
+Age_by_EdLevel,18-24 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",20
+Age_by_EdLevel,18-24 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",495
+Age_by_EdLevel,18-24 years old,Some college/university study without earning a degree,496
+Age_by_EdLevel,18-24 years old,Something else,53
+Age_by_EdLevel,25-34 years old,"Associate degree (A.A., A.S., etc.)",231
+Age_by_EdLevel,25-34 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",3985
+Age_by_EdLevel,25-34 years old,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",2178
+Age_by_EdLevel,25-34 years old,Primary/elementary school,30
+Age_by_EdLevel,25-34 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",157
+Age_by_EdLevel,25-34 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",288
+Age_by_EdLevel,25-34 years old,Some college/university study without earning a degree,843
+Age_by_EdLevel,25-34 years old,Something else,76
+Age_by_EdLevel,35-44 years old,"Associate degree (A.A., A.S., etc.)",176
+Age_by_EdLevel,35-44 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",2115
+Age_by_EdLevel,35-44 years old,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",1685
+Age_by_EdLevel,35-44 years old,Primary/elementary school,26
+Age_by_EdLevel,35-44 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",249
+Age_by_EdLevel,35-44 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",197
+Age_by_EdLevel,35-44 years old,Some college/university study without earning a degree,665
+Age_by_EdLevel,35-44 years old,Something else,36
+Age_by_EdLevel,45-54 years old,"Associate degree (A.A., A.S., etc.)",68
+Age_by_EdLevel,45-54 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",783
+Age_by_EdLevel,45-54 years old,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",616
+Age_by_EdLevel,45-54 years old,Primary/elementary school,7
+Age_by_EdLevel,45-54 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",153
+Age_by_EdLevel,45-54 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",70
+Age_by_EdLevel,45-54 years old,Some college/university study without earning a degree,344
+Age_by_EdLevel,45-54 years old,Something else,12
+Age_by_EdLevel,55-64 years old,"Associate degree (A.A., A.S., etc.)",22
+Age_by_EdLevel,55-64 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",237
+Age_by_EdLevel,55-64 years old,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",196
+Age_by_EdLevel,55-64 years old,Primary/elementary school,4
+Age_by_EdLevel,55-64 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",65
+Age_by_EdLevel,55-64 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",17
+Age_by_EdLevel,55-64 years old,Some college/university study without earning a degree,88
+Age_by_EdLevel,55-64 years old,Something else,3
+Age_by_EdLevel,65 years or older,"Associate degree (A.A., A.S., etc.)",4
+Age_by_EdLevel,65 years or older,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",25
+Age_by_EdLevel,65 years or older,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",22
+Age_by_EdLevel,65 years or older,Primary/elementary school,2
+Age_by_EdLevel,65 years or older,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",13
+Age_by_EdLevel,65 years or older,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",1
+Age_by_EdLevel,65 years or older,Some college/university study without earning a degree,7
+Age_by_EdLevel,65 years or older,Something else,1
+Age_by_EdLevel,Prefer not to say,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",11
+Age_by_EdLevel,Prefer not to say,"Master's degree (M.A., M.S., M.Eng., MBA, etc.)",4
+Age_by_EdLevel,Prefer not to say,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",2
+Age_by_EdLevel,Prefer not to say,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",2
+Age_by_EdLevel,Prefer not to say,Some college/university study without earning a degree,3
+Age_by_EdLevel,Prefer not to say,Something else,2
+Age_by_EdLevel,Under 18 years old,"Associate degree (A.A., A.S., etc.)",1
+Age_by_EdLevel,Under 18 years old,"Bachelor's degree (B.A., B.S., B.Eng., etc.)",5
+Age_by_EdLevel,Under 18 years old,Primary/elementary school,38
+Age_by_EdLevel,Under 18 years old,"Professional degree (JD, MD, Ph.D, Ed.D, etc.)",2
+Age_by_EdLevel,Under 18 years old,"Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)",73
+Age_by_EdLevel,Under 18 years old,Some college/university study without earning a degree,10
+Age_by_EdLevel,Under 18 years old,Something else,7
